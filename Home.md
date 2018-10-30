@@ -1,0 +1,58 @@
+Welcome to the spanish_job_market wiki!
+
+## Components del grup:
+
+- Antonio Milán Otero
+
+## Descripció dels fitxers
+
+La estructura del repositori es la següent:
+
+```
+spanish_job_market
+  |_ data
+    |_ ofers_2018_10_29.csv
+  |_ src
+    |_ jobs_extractor.py
+  |_ environment.yml
+  |_ LICENSE
+  |_ README.md
+```
+La primera carpeta que trobem es la anomenada __data__, i en aquesta es troba el dataset creat.
+Seguidament trobem la carpeta __src__ en la qual tenim el codi utilitzat per a la creació del dataset.
+
+A més d'aquestes dues carpetes tenim els fitxers de la llicència (__LICENSE__), __README.md__ i __environment.yml__. El primer conté la llicència utilitzada per al software creat en aquest projecte. El segon, es el fitxer que es mostrará a la plana principal del repositori i serveix també com a presentació del projecte.
+
+L'últim fitxer, __environment.yml__, es un yml en el que s'ha exportat el conda environment utilitzat per al desenvolupament d'aquest projecte. Es pot fer ús d'ell utilitzant __Anaconda__. Si no està instal·lat, es pot installar següint les instruccions de la seva web: http://docs.anaconda.com/anaconda/install/
+
+I després executar la següent comanda:
+
+```shell
+conda env create -f environment.yml
+```
+
+Si es vol executar el script utilitzat per a la creació del dataset, es pot fer de la següent manera. Un cop descarregat o clonat el repositori, creat i activat el conda environment (si es necessita), anar al directori __src__ i executar la següent comanda:
+
+```shell
+python jobs_extractor.py --help
+```
+
+Aquesta comanda mostrarà la ajuda sobre com s'ha d'executar aquest script. Hauria de mostrar-se en pantalla la següent informació:
+
+
+```zsh
+(uoc) src ➤ python jobs_extractor.py -h
+usage: jobs_extractor.py [-h] [-f FILENAME] [-wt WAIT_TIME]
+
+Extract job offers.
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -f FILENAME, --filename FILENAME
+                        Filename where data will be saved. The date will be
+                        added at the end of it.
+  -wt WAIT_TIME, --wait_time WAIT_TIME
+                        Time to wait between requests, used to prevent the
+                        overload of the server.
+```
+
