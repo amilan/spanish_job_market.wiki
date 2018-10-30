@@ -40,7 +40,7 @@ python jobs_extractor.py --help
 Aquesta comanda mostrarà la ajuda sobre com s'ha d'executar aquest script. Hauria de mostrar-se en pantalla la següent informació:
 
 
-```zsh
+```shell
 (uoc) src ➤ python jobs_extractor.py -h
 usage: jobs_extractor.py [-h] [-f FILENAME] [-wt WAIT_TIME]
 
@@ -50,9 +50,13 @@ optional arguments:
   -h, --help            show this help message and exit
   -f FILENAME, --filename FILENAME
                         Filename where data will be saved. The date will be
-                        added at the end of it.
+                        added at the end of it. This argument is optional, the
+                        default value will be saved under the data directory
+                        with the name: offers_XXXX-XX-XX.csv. Where XXXX-XX-XX
+                        is the actual date.
   -wt WAIT_TIME, --wait_time WAIT_TIME
                         Time to wait between requests, used to prevent the
-                        overload of the server.
+                        overload of the server. The default wait time is 5
+                        seconds.
 ```
 
