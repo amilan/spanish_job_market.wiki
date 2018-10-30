@@ -13,7 +13,7 @@ spanish_job_market
   |_ data
     |_ ofers_2018_10_29.csv
   |_ docs
-    |_ milan_pract1.pdf
+    |_ milan_practica1.pdf
   |_ src
     |_ jobs_extractor.py
   |_ environment.yml
