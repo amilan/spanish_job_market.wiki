@@ -12,16 +12,19 @@ La estructura del repositori es la següent:
 spanish_job_market
   |_ data
     |_ ofers_2018_10_29.csv
+  |_ docs
+    |_ milan_pract1.pdf
   |_ src
     |_ jobs_extractor.py
   |_ environment.yml
   |_ LICENSE
   |_ README.md
 ```
-La primera carpeta que trobem es la anomenada __data__, i en aquesta es troba el dataset creat.
+La primera carpeta que trobem es la anomenada __data__, i en aquesta es troba el dataset creat. En la carpeta __docs__ trobem la memòria de la pràctica 1, en la que es dona respostes a les preguntes plantejades.
+
 Seguidament trobem la carpeta __src__ en la qual tenim el codi utilitzat per a la creació del dataset.
 
-A més d'aquestes dues carpetes tenim els fitxers de la llicència (__LICENSE__), __README.md__ i __environment.yml__. El primer conté la llicència utilitzada per al software creat en aquest projecte. El segon, es el fitxer que es mostrará a la plana principal del repositori i serveix també com a presentació del projecte.
+A més d'aquestes carpetes tenim els fitxers de la llicència (__LICENSE__), __README.md__ i __environment.yml__. El primer conté la llicència utilitzada per al software creat en aquest projecte. El segon, es el fitxer que es mostrará a la plana principal del repositori i serveix també com a presentació del projecte.
 
 L'últim fitxer, __environment.yml__, es un yml en el que s'ha exportat el conda environment utilitzat per al desenvolupament d'aquest projecte. Es pot fer ús d'ell utilitzant __Anaconda__. Si no està instal·lat, es pot installar següint les instruccions de la seva web: http://docs.anaconda.com/anaconda/install/
 
