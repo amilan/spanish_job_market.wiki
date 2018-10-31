@@ -63,3 +63,6 @@ optional arguments:
                         seconds.
 ```
 
+## Exemple d'execució
+
+![alt text](https://github.com/amilan/spanish_job_market/blob/master/images/short_run_3.png)
