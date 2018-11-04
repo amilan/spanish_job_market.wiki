@@ -58,8 +58,9 @@ Aquesta comanda mostrarà la ajuda sobre com s'ha d'executar aquest script. Haur
 
 
 ```shell
-(uoc) src ➤ python jobs_extractor.py -h
+(uoc) src ➤ python jobs_extractor.py -h                                                                                                                                                             git:master*
 usage: jobs_extractor.py [-h] [-f FILENAME] [-wt WAIT_TIME]
+                         [-nd NUMBER_OF_DAYS] [-td] [--testing]
 
 Extract job offers.
 
@@ -75,6 +76,35 @@ optional arguments:
                         Time to wait between requests, used to prevent the
                         overload of the server. The default wait time is 5
                         seconds.
+  -nd NUMBER_OF_DAYS, --number_of_days NUMBER_OF_DAYS
+                        Set the number of days to collect data.
+  -td, --today          Collect the data from today.
+  --testing             Test with a limited number of pages.
+
+```
+
+Per últim, si volem combinar dos datasets, es pot fer de la següent manera:
+
+```shell
+(uoc) src ➤ python dataset_merge.py ../data/offers_2018-10-29.csv ../data/offers_2018-10-30.csv ../data/first_output.csv
+```
+
+Igual que abans, es pot consultar les opcions d'aquest script amb:
+
+```shell
+(uoc) src ➤ python dataset_merge.py -h                                                                                                                                                              git:master*
+usage: dataset_merge.py [-h] dataset_1 dataset_2 output
+
+Combine two datasets.
+
+positional arguments:
+  dataset_1   1st dataset to merge.
+  dataset_2   2nd dataset to merge.
+  output      Dataset combining the two inputs.
+
+optional arguments:
+  -h, --help  show this help message and exit
+
 ```
 
 ## Exemple d'execució
