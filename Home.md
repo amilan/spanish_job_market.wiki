@@ -11,14 +11,17 @@ La estructura del repositori es la següent:
 ```
 .
 ├── data
-│   ├── merged_dataset.csv
-│   ├── offers_2018-10-29.csv
-│   ├── offers_2018-10-30.csv
-│   ├── offers_2018-10-31.csv
-│   ├── offers_2018-11-01.csv
-│   ├── offers_2018-11-02.csv
-│   ├── offers_2018-11-03.csv
-│   └── offers_last_3_days.csv
+│   ├── offers_dataset.csv
+│   └── partial_datasets
+│       ├── first_output.csv
+│       ├── offers_2018-10-29.csv
+│       ├── offers_2018-10-30.csv
+│       ├── offers_2018-10-31.csv
+│       ├── offers_2018-11-01.csv
+│       ├── offers_2018-11-02.csv
+│       ├── offers_2018-11-03.csv
+│       ├── offers_2018-11-04.csv
+│       └── offers_last_3_days.csv
 ├── docs
 │   └── milan_practica1.pdf
 ├── environment.yml
@@ -34,7 +37,9 @@ La estructura del repositori es la següent:
     └── request_handler.py
 ```
 
-La primera carpeta que trobem es la anomenada __data__, i en aquesta es troba el dataset creat. En la carpeta __docs__ trobem la memòria de la pràctica 1, en la que es dona respostes a les preguntes plantejades.
+La primera carpeta que trobem es la anomenada __data__, i en aquesta es troba el dataset creat, __offers_dataset.csv__. També trobem els diferents datasets parcials que hem utilitzat per tests i per crear el dataset final.
+
+En la carpeta __docs__ trobem la memòria de la pràctica 1, en la que es dona respostes a les preguntes plantejades.
 
 Seguidament trobem la carpeta __src__ en la qual tenim el codi utilitzat per a la creació del dataset.
 
