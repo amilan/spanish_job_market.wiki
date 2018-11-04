@@ -9,17 +9,31 @@ Welcome to the spanish_job_market wiki!
 La estructura del repositori es la següent:
 
 ```
-spanish_job_market
-  |_ data
-    |_ ofers_2018_10_29.csv
-  |_ docs
-    |_ milan_practica1.pdf
-  |_ src
-    |_ jobs_extractor.py
-  |_ environment.yml
-  |_ LICENSE
-  |_ README.md
+.
+├── data
+│   ├── merged_dataset.csv
+│   ├── offers_2018-10-29.csv
+│   ├── offers_2018-10-30.csv
+│   ├── offers_2018-10-31.csv
+│   ├── offers_2018-11-01.csv
+│   ├── offers_2018-11-02.csv
+│   ├── offers_2018-11-03.csv
+│   └── offers_last_3_days.csv
+├── docs
+│   └── milan_practica1.pdf
+├── environment.yml
+├── images
+│   ├── combined_map.png
+│   └── short_run_3.png
+├── LICENSE
+├── README.md
+└── src
+    ├── commons.py
+    ├── dataset_merge.py
+    ├── jobs_extractor.py
+    └── request_handler.py
 ```
+
 La primera carpeta que trobem es la anomenada __data__, i en aquesta es troba el dataset creat. En la carpeta __docs__ trobem la memòria de la pràctica 1, en la que es dona respostes a les preguntes plantejades.
 
 Seguidament trobem la carpeta __src__ en la qual tenim el codi utilitzat per a la creació del dataset.
